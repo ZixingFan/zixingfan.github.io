@@ -7,14 +7,13 @@ Victoria University of Wellington, New Zealand
 
 ## Research Interests
 
-Psycholinguistics · Neurolinguistics · Multiword Expressions · Language Processing
-Language Development · Electrophysiology (EEG/ERP)
+Psycholinguistics · Neurolinguistics · Multiword Expressions · Language Processing · Language Development · Electrophysiology (EEG/ERP)
 
 ## Publications
 
 ### 2024
 
-**Assessing Narrative Microstructure in Mandarin-Speaking School-Age Children**
+**[Assessing Narrative Microstructure in Mandarin-Speaking School-Age Children](fan-xu-2024.html)**
 
 Fan, Z., & Xu, J. (2024). *Language, Speech, and Hearing Services in Schools, 55*(1), 199–216.
 
