@@ -6,7 +6,7 @@ Victoria University of Wellington, New Zealand
 
 ## Research Interests
 
-Psycholinguistics · Neurolinguistics · Multiword Expressions · Language processing
+Psycholinguistics · Neurolinguistics · Multiword Expressions · Language Processing
 Language Development · Electrophysiology (EEG/ERP)
 
 ## Publications
